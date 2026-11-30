@@ -1,0 +1,43 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.enclavecore'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.enclavecore"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+    minSdkVersion 26
+    // Optional fixed App Check debug token for judge builds, injected from the environment so it
+    // never lives in source control. Empty means "let the SDK generate one per install".
+    buildConfigField "String", "APPCHECK_DEBUG_TOKEN", "\"${System.getenv('ENCLAVE_APPCHECK_DEBUG_TOKEN') ?: ''}\""
+  }
+  buildFeatures {
+    buildConfig true
+  }
+  lintOptions {
+    abortOnError false
+  }
+}
+
+dependencies {
+  // Firebase AI Logic: cloud Gemini + hybrid on-device Gemini Nano (ML Kit Prompt API)
+  implementation "com.google.firebase:firebase-ai:18.2.0"
+  implementation "com.google.firebase:firebase-ai-ondevice:16.0.0-beta08"
+  implementation "com.google.firebase:firebase-appcheck-debug:20.1.0"
+  implementation "org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1"
+  implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2"
+}
+
+// firebase-ai-ondevice pulls com.google.mlkit:genai-schema, which is compiled with Kotlin 2.4 metadata.
+// React Native's toolchain compiles with Kotlin 2.2; the stdlib is backward compatible, so let this
+// module read the newer metadata instead of upgrading Kotlin for every library in the app.
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+  compilerOptions {
+    freeCompilerArgs.add("-Xskip-metadata-version-check")
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "enclave-core",
+  "version": "0.1.0",
+  "description": "Enclave native core: Firebase AI Logic hybrid inference, Keystore sealing, guarded phone actions",
+  "main": "src/index.ts",
+  "license": "Apache-2.0"
+}

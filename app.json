@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Enclave",
+    "slug": "enclave",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0C10",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.splitbrain.agent",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0C10",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "com.android.alarm.permission.SET_ALARM",
+        "USE_BIOMETRIC"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ],
+      "expo-font",
+      "expo-local-authentication",
+      "./plugins/with-windows-cmake-paths.js"
+    ]
+  }
+}

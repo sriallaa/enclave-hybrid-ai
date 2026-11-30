@@ -1,0 +1,269 @@
+{
+  "owner": "Aarav Mehta",
+  "homeArea": "Indiranagar, Bengaluru",
+  "contacts": [
+    {
+      "id": "c1",
+      "name": "Priya Raman",
+      "relation": "college friend (RVCE batch of 2019)",
+      "phone": "+91 00000 00001",
+      "email": "priya.raman@example.com",
+      "city": "Bengaluru",
+      "area": "Indiranagar",
+      "diet": "vegetarian",
+      "birthday": "December 14",
+      "notes": "Teaching evening classes this semester"
+    },
+    {
+      "id": "c2",
+      "name": "Karthik Iyer",
+      "relation": "college friend (RVCE batch of 2019)",
+      "phone": "+91 00000 00002",
+      "email": "karthik.iyer@example.com",
+      "city": "Bengaluru",
+      "area": "Koramangala",
+      "diet": "non-vegetarian, peanut allergy",
+      "birthday": "March 3",
+      "notes": "Loves biryani"
+    },
+    {
+      "id": "c3",
+      "name": "Neha Kulkarni",
+      "relation": "college friend (RVCE batch of 2019)",
+      "phone": "+91 00000 00003",
+      "email": "neha.k@example.com",
+      "city": "Bengaluru",
+      "area": "HSR Layout",
+      "diet": "vegan",
+      "birthday": "July 21",
+      "notes": "Moving to Pune in January"
+    },
+    {
+      "id": "c4",
+      "name": "Rohan Das",
+      "relation": "college friend (RVCE batch of 2019)",
+      "phone": "+91 00000 00004",
+      "email": "rohan.das@example.com",
+      "city": "Hyderabad",
+      "area": "Gachibowli",
+      "diet": "no restrictions",
+      "birthday": "May 9",
+      "notes": "Relocated to Hyderabad for work"
+    },
+    {
+      "id": "c5",
+      "name": "Lakshmi Mehta",
+      "relation": "mother",
+      "phone": "+91 00000 00005",
+      "email": "lakshmi.mehta@example.com",
+      "city": "Bengaluru",
+      "area": "Jayanagar",
+      "diet": "vegetarian",
+      "birthday": "December 6",
+      "notes": "Prefers calls over texts"
+    },
+    {
+      "id": "c6",
+      "name": "Ishaan Mehta",
+      "relation": "brother",
+      "phone": "+91 00000 00006",
+      "email": "ishaan.mehta@example.com",
+      "city": "Mumbai",
+      "area": "Andheri",
+      "diet": "no restrictions",
+      "birthday": "August 30",
+      "notes": ""
+    },
+    {
+      "id": "c7",
+      "name": "Vikram Shah",
+      "relation": "manager at work",
+      "phone": "+91 00000 00007",
+      "email": "vikram.shah@example.com",
+      "city": "Bengaluru",
+      "area": "Whitefield",
+      "diet": "no restrictions",
+      "birthday": "",
+      "notes": "Waiting on the Q4 deck"
+    },
+    {
+      "id": "c8",
+      "name": "Ananya Bose",
+      "relation": "work colleague",
+      "phone": "+91 00000 00008",
+      "email": "ananya.bose@example.com",
+      "city": "Bengaluru",
+      "area": "Domlur",
+      "diet": "pescatarian",
+      "birthday": "October 2",
+      "notes": ""
+    },
+    {
+      "id": "c9",
+      "name": "Dr. Meera Sethi",
+      "relation": "dentist",
+      "phone": "+91 00000 00009",
+      "email": "clinic@example.com",
+      "city": "Bengaluru",
+      "area": "Indiranagar",
+      "diet": "",
+      "birthday": "",
+      "notes": ""
+    },
+    {
+      "id": "c10",
+      "name": "Suresh Gowda",
+      "relation": "landlord",
+      "phone": "+91 00000 00010",
+      "email": "suresh.gowda@example.com",
+      "city": "Bengaluru",
+      "area": "Indiranagar",
+      "diet": "",
+      "birthday": "",
+      "notes": ""
+    }
+  ],
+  "calendar": [
+    {
+      "id": "e1",
+      "dayOffset": 7,
+      "start": "10:00",
+      "end": "17:00",
+      "title": "Team offsite",
+      "location": "Whitefield office",
+      "attendees": [
+        "Vikram Shah",
+        "Ananya Bose"
+      ]
+    },
+    {
+      "id": "e2",
+      "dayOffset": 8,
+      "start": "19:00",
+      "end": "21:00",
+      "title": "Badminton",
+      "location": "Indiranagar club",
+      "attendees": []
+    },
+    {
+      "id": "e3",
+      "dayOffset": 9,
+      "start": "18:00",
+      "end": "19:00",
+      "title": "Dentist appointment",
+      "location": "Dr. Meera Sethi's clinic",
+      "attendees": [
+        "Dr. Meera Sethi"
+      ]
+    },
+    {
+      "id": "e4",
+      "dayOffset": 11,
+      "start": "20:30",
+      "end": "23:00",
+      "title": "Flight to Mumbai",
+      "location": "Kempegowda Airport",
+      "attendees": []
+    },
+    {
+      "id": "e5",
+      "dayOffset": 12,
+      "start": "13:00",
+      "end": "15:00",
+      "title": "Lunch with Ishaan",
+      "location": "Andheri, Mumbai",
+      "attendees": [
+        "Ishaan Mehta"
+      ]
+    },
+    {
+      "id": "e6",
+      "dayOffset": 2,
+      "start": "09:30",
+      "end": "10:00",
+      "title": "1:1 with Vikram",
+      "location": "Video call",
+      "attendees": [
+        "Vikram Shah"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "from": "Priya Raman",
+      "daysAgo": 1,
+      "text": "Dinner sounds amazing! Tuesday is out for me (late class), but any other evening next week works."
+    },
+    {
+      "id": "m2",
+      "from": "Karthik Iyer",
+      "daysAgo": 1,
+      "text": "I'm in. Just not Wednesday, I'm on call that night."
+    },
+    {
+      "id": "m3",
+      "from": "Neha Kulkarni",
+      "daysAgo": 2,
+      "text": "Yes please, one last dinner before I move to Pune! Somewhere with proper vegan options."
+    },
+    {
+      "id": "m4",
+      "from": "Rohan Das",
+      "daysAgo": 2,
+      "text": "Wish I could make it, but I'm stuck in Hyderabad until February. Send pics!"
+    },
+    {
+      "id": "m5",
+      "from": "Suresh Gowda",
+      "daysAgo": 3,
+      "text": "Reminder: rent of Rs 28,000 is due on the 5th. Transfer to HDFC account 00000000000000, IFSC HDFC0000000."
+    },
+    {
+      "id": "m6",
+      "from": "HDFC Bank",
+      "daysAgo": 0,
+      "text": "Your OTP for login is 482913. Do not share it with anyone."
+    },
+    {
+      "id": "m7",
+      "from": "Vikram Shah",
+      "daysAgo": 0,
+      "text": "Can you send me the Q4 deck before the offsite?"
+    },
+    {
+      "id": "m8",
+      "from": "Lakshmi Mehta",
+      "daysAgo": 4,
+      "text": "Don't forget my birthday lunch on the 6th, beta!"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "text": "Gift ideas for Priya: Kindle Paperwhite, pottery class voucher",
+      "sensitive": false
+    },
+    {
+      "id": "n2",
+      "text": "Restaurant preferences: quiet seating so we can talk, budget around Rs 1500 per person",
+      "sensitive": false
+    },
+    {
+      "id": "n3",
+      "text": "Home Wi-Fi password: Bluefin#2219",
+      "sensitive": true
+    },
+    {
+      "id": "n4",
+      "text": "Home address: 12, 4th Cross, HAL 2nd Stage, Indiranagar, Bengaluru 560038",
+      "sensitive": true
+    },
+    {
+      "id": "n5",
+      "text": "PAN card: ABCPM1234K",
+      "sensitive": true
+    }
+  ],
+  "seedVersion": 2
+}

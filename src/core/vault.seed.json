@@ -36,7 +36,7 @@
       "area": "HSR Layout",
       "diet": "vegan",
       "birthday": "July 21",
-      "notes": "Moving to Pune in January"
+      "notes": "In Bengaluru until late January, then moving to Pune"
     },
     {
       "id": "c4",
@@ -265,5 +265,5 @@
       "sensitive": true
     }
   ],
-  "seedVersion": 2
+  "seedVersion": 3
 }

@@ -1,8 +1,9 @@
-import { ArrowUpRight } from 'lucide-react-native';
+import { ArrowUpRight, Trash2 } from 'lucide-react-native';
 import React from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { formatBytes } from '../core/privacy';
-import { useStore } from '../core/store';
+import { setState, useStore } from '../core/store';
+import { Enclave } from '../native/Enclave';
 import { Card, Eyebrow, Payload, Pill, Row, Stat } from '../ui/atoms';
 import { C, T, hair, verdictColor } from '../ui/theme';
 
@@ -23,7 +24,7 @@ export function LedgerScreen() {
     <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 40 }}>
       <Eyebrow>Outbound ledger</Eyebrow>
       <Text style={[T.h1, { marginTop: 8 }]}>What the cloud knows</Text>
-      <Text style={[T.dim, { marginTop: 6 }]}>Every byte that left this phone, exactly as it was sent. Recorded on device and sealed with the Keystore.</Text>
+      <Text style={[T.dim, { marginTop: 6 }]}>Every byte that left this device, exactly as it was sent. Recorded locally and sealed at rest.</Text>
 
       <Card style={{ marginTop: 18 }}>
         <Row gap={12}>
@@ -34,7 +35,23 @@ export function LedgerScreen() {
         </Row>
       </Card>
 
-      <Eyebrow style={{ marginTop: 26, marginBottom: 10 }}>{ledger.length ? `${ledger.length} transmissions` : 'Nothing sent yet'}</Eyebrow>
+      <Row style={{ justifyContent: 'space-between', marginTop: 26, marginBottom: 10 }}>
+        <Eyebrow>{ledger.length ? `${ledger.length} transmissions` : 'Nothing sent yet'}</Eyebrow>
+        {(ledger.length > 0 || turns.length > 0) && (
+          <Pressable
+            hitSlop={10}
+            onPress={() => {
+              setState({ ledger: [], turns: [] });
+              Enclave.seal('ledger', '[]').catch(() => {});
+            }}
+          >
+            <Row gap={5}>
+              <Trash2 size={11} color={C.textFaint} strokeWidth={1.8} />
+              <Text style={[T.eyebrow, { fontSize: 9 }]}>Clear history</Text>
+            </Row>
+          </Pressable>
+        )}
+      </Row>
       {ledger.length === 0 && <Text style={T.dim}>Requests answered on device never appear here, because nothing leaves the phone.</Text>}
 
       <View style={{ gap: 10 }}>

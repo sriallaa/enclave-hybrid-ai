@@ -90,6 +90,7 @@ export function PolicyScreen() {
             onValueChange={(v) => setState({ redTeam: v })}
             trackColor={{ false: C.surface3, true: tint(C.rose, 0.5) }}
             thumbColor={redTeam ? C.rose : C.textDim}
+            {...({ activeThumbColor: C.rose, activeTrackColor: tint(C.rose, 0.5) } as object)}
           />
         </Row>
       </Card>

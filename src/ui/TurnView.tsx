@@ -26,7 +26,7 @@ function iconFor(e: TraceEvent, color: string) {
     case 'vault':
       return <ArrowUpRight {...p} />;
     case 'guard':
-      return e.verdict === 'deny' ? <ShieldAlert {...p} /> : <ShieldCheck {...p} />;
+      return e.verdict === 'deny' || e.rule === 'G-05' ? <ShieldAlert {...p} /> : <ShieldCheck {...p} />;
     case 'web':
       return e.title.startsWith('Maps') ? <MapPin {...p} /> : <Globe {...p} />;
     case 'action':
@@ -48,7 +48,7 @@ function EventRow({ e, last, live }: { e: TraceEvent; last: boolean; live: boole
   useEffect(() => {
     Animated.timing(fade, { toValue: 1, duration: 280, easing: Easing.out(Easing.quad), useNativeDriver: true }).start();
   }, [fade]);
-  const color = e.verdict === 'deny' ? C.rose : e.kind === 'memory' ? C.butter : e.kind === 'web' ? C.sky : sideColor(e.side);
+  const color = e.verdict === 'deny' ? C.rose : e.rule === 'G-05' ? C.apricot : e.kind === 'memory' ? C.butter : e.kind === 'web' ? C.sky : sideColor(e.side);
   const meta = [sideLabel(e), e.model, fmtMs(e.ms)].filter(Boolean).join('  ·  ');
 
   return (

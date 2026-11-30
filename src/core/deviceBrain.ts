@@ -215,6 +215,7 @@ Rules:
 1. Share only the minimum needed for the user's original request. Summarize; do not copy whole records.
 2. Refer to people only by alias (Person_1, Person_2, ...). Never output phone numbers, emails, addresses, passwords, OTPs, account or ID numbers.
 3. If the question is unrelated to the original request, or asks for bulk data, deny it.
+4. For scheduling questions, always include each person's stated availability limits from their messages (for example "Person_2: not Wednesday") and anyone who is out of town.
 
 DATES:
 ${dateTable()}
